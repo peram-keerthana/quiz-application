@@ -1,0 +1,122 @@
+```html
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>View Questions</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<h1>All Questions</h1>
+
+
+<table border="1">
+
+
+<tr>
+
+<th>ID</th>
+<th>Question</th>
+<th>Option 1</th>
+<th>Option 2</th>
+<th>Option 3</th>
+<th>Option 4</th>
+<th>Answer</th>
+<th>Edit</th>
+<th>Delete</th>
+
+</tr>
+
+
+
+{% for question in questions %}
+
+
+<tr>
+
+
+<td>{{ question[0] }}</td>
+
+<td>{{ question[1] }}</td>
+
+<td>{{ question[2] }}</td>
+
+<td>{{ question[3] }}</td>
+
+<td>{{ question[4] }}</td>
+
+<td>{{ question[5] }}</td>
+
+<td>{{ question[6] }}</td>
+
+
+
+<td>
+
+<a href="/edit_question/{{ question[0] }}">
+
+<button>
+Edit
+</button>
+
+</a>
+
+</td>
+
+
+
+<td>
+
+<a href="/delete_question/{{ question[0] }}"
+onclick="return confirm('Delete this question?')">
+
+<button>
+Delete
+</button>
+
+</a>
+
+</td>
+
+
+
+</tr>
+
+
+{% endfor %}
+
+
+
+</table>
+
+
+<br>
+
+
+<a href="/admin_dashboard">
+
+<button>
+Back to Dashboard
+</button>
+
+</a>
+
+
+</div>
+
+
+</body>
+
+</html>
+```

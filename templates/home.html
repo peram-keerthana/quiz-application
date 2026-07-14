@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Application</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h1>Quiz Application</h1>
+
+    <h2>Welcome, {{ username }} 👋</h2>
+
+    <br>
+
+    <a href="/quiz">
+        <button>Start Quiz</button>
+    </a>
+
+    <br><br>
+
+    <a href="/scoreboard">
+        <button>View Scoreboard</button>
+    </a>
+    <br><br>
+
+<a href="/logout">
+    <button>Logout</button>
+</a>
+
+</body>
+</html>

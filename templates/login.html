@@ -1,0 +1,36 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Application</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h1>Quiz Application</h1>
+
+    <form action="/login" method="POST">
+
+        <label>Enter Your Name</label>
+
+        <br><br>
+
+        <input
+            type="text"
+            name="username"
+            placeholder="Enter your name"
+            required>
+
+        <br><br>
+
+        <button type="submit">
+            Login
+        </button>
+
+    </form>
+
+</body>
+</html>
+```

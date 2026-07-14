@@ -1,0 +1,230 @@
+```css
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    background: #f2f4f8;
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+}
+
+
+
+.container {
+
+    background: white;
+
+    width: 90%;
+
+    max-width: 700px;
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+
+    text-align: center;
+
+}
+
+
+
+h1 {
+
+    margin-bottom: 20px;
+
+    color: #333;
+
+}
+
+
+
+h2 {
+
+    margin: 15px;
+
+    color: #444;
+
+}
+
+
+
+input {
+
+    width: 90%;
+
+    padding: 12px;
+
+    margin: 8px;
+
+    border-radius: 8px;
+
+    border: 1px solid #ccc;
+
+    font-size: 16px;
+
+}
+
+
+
+button {
+
+    background: #2563eb;
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 25px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+}
+
+
+
+button:hover {
+
+    background: #1d4ed8;
+
+}
+
+
+
+a {
+
+    text-decoration: none;
+
+}
+
+
+
+.question {
+
+    text-align: left;
+
+    margin: 20px 0;
+
+    padding: 15px;
+
+    background: #f8fafc;
+
+    border-radius: 10px;
+
+}
+
+
+
+.option {
+
+    margin: 10px;
+
+}
+
+
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    margin-top: 20px;
+
+}
+
+
+
+th {
+
+    background: #2563eb;
+
+    color: white;
+
+}
+
+
+
+th, td {
+
+    padding: 12px;
+
+    border: 1px solid #ddd;
+
+}
+
+
+
+.card {
+
+    background: #ffffff;
+
+    padding: 20px;
+
+    margin: 15px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+
+}
+
+
+
+/* Mobile Responsive */
+
+@media(max-width:600px){
+
+
+    .container {
+
+        width:95%;
+
+        padding:20px;
+
+    }
+
+
+    table {
+
+        font-size:12px;
+
+    }
+
+
+    button {
+
+        width:90%;
+
+        margin:5px;
+
+    }
+
+
+    input {
+
+        width:100%;
+
+    }
+
+}
+```

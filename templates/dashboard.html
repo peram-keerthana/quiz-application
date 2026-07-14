@@ -1,0 +1,76 @@
+```html
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<h1>Quiz Statistics Dashboard</h1>
+
+
+<h2>Total Users</h2>
+
+<p>
+{{ total_users }}
+</p>
+
+
+
+<h2>Total Quizzes Taken</h2>
+
+<p>
+{{ total_quizzes }}
+</p>
+
+
+
+<h2>Highest Score</h2>
+
+<p>
+{{ highest_score }}
+</p>
+
+
+
+<h2>Average Score</h2>
+
+<p>
+{{ average_score }}
+</p>
+
+
+
+<br>
+
+
+<a href="/admin_dashboard">
+
+<button>
+Back to Admin
+</button>
+
+</a>
+
+
+
+</div>
+
+
+</body>
+
+
+</html>
+```
